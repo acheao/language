@@ -1,7 +1,9 @@
 ﻿```
+a charismatic presence
 a fair bit (of)
 A fresh squeeze of lime
 a headline act
+a minimum of
 a raft of
 a small handful
 a whole raft of
@@ -20,6 +22,7 @@ be blessed with
 be drawn to something
 be topped with
 bend grammar
+blow up
 blow your mind
 board of governors
 bound to
@@ -28,6 +31,7 @@ buried by work
 ```
 
 ```
+cable news
 carries more weight in marking
 carry out
 center on/centre on
@@ -59,6 +63,8 @@ end of an era
 ```
 
 ```
+face detection
+facial recognition
 factual information
 falls squarely within
 fed up with
@@ -72,6 +78,7 @@ Freshman
 ```
 
 ```
+gathered on
 gelatin paper
 get stuck
 get the ball rolling
@@ -133,6 +140,7 @@ multiple choice
 nail clipper
 nail scissors
 native tongue
+neural network algorithms
 No harm done
 ```
 
@@ -161,6 +169,7 @@ quick fix
 ```
 
 ```
+radical right
 reach a decision
 reached out
 reaching out
@@ -168,6 +177,7 @@ realistic situations
 refers to
 retinol serum
 ring a bell
+rolled their eyes
 rummage sale
 running water
 ```
@@ -199,6 +209,10 @@ tailored guidance
 take a hammering
 take great exception
 tangle with
+the Constitutional Convention
+the corporate merger
+the period between sunrise and full dawn
+the period between sunset and full night
 the sniffles
 ticked all the boxes
 to expand
@@ -217,4 +231,5 @@ washed away
 who fared the best
 wind farm
 wipe out
+woke left
 ```

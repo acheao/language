@@ -21,10 +21,12 @@ ableism
 ✓ accomplish
 ✓ accordance
 ✓ accordingly
+accountant
 ✓ accuracy
 ✓ accurate
 accusatory
 ✓ aching
+acidity
 ✓ acquire
 acronym
 ✓ acute
@@ -43,6 +45,7 @@ admissible
 ✓ advance
 ✓ advanced
 ✓ advantage
+advent
 ✓ adventure
 ✓ adversary
 ✓ advisory
@@ -67,6 +70,7 @@ Alarmed
 ✓ alcohol
 ✓ alcoholism
 ✓ algae
+alkaline
 ✓ all-time
 ✓ Allah
 ✓ allegation
@@ -90,6 +94,7 @@ Alarmed
 ✓ amused
 ✓ anecdote
 anecdotes
+anemia
 ✓ animate
 ✓ ankle
 ✓ anniversary
@@ -97,6 +102,7 @@ anecdotes
 ✓ anti-malaria
 ✓ antibiotic
 ✓ antics
+antidote
 antithetical/contradictory/opposite
 ✓ anxiety
 ✓ apartment
@@ -161,6 +167,7 @@ attractive
 ✓ auction
 ✓ audience
 ✓ audio
+audit
 ✓ auditor
 ✓ authentic
 ✓ authentically
@@ -188,6 +195,7 @@ axe
 ✓ balcony
 ✓ ballet
 ✓ ballooned
+balloons
 ✓ ballot
 ✓ band
 ✓ bankruptcy
@@ -248,6 +256,7 @@ blade
 ✓ boosting
 ✓ bounce
 ✓ bound
+braced
 ✓ bracket
 ✓ brand
 ✓ brass
@@ -333,6 +342,7 @@ cement
 certificate
 chalet
 champion
+championship
 channel
 chapel
 character
@@ -396,6 +406,7 @@ cluster
 clutch
 clutter
 coach
+coached
 coal
 coalition
 coarse
@@ -412,6 +423,7 @@ collaborative
 collapse
 collar
 colleague
+colleagues
 collectively
 collide
 collision
@@ -451,6 +463,7 @@ comprehend
 comprehensive
 comprise
 compromise
+compromising
 compulsory
 concentrated
 concentration
@@ -460,6 +473,7 @@ concession
 condemn
 condemnation
 conditioner
+condone
 conduct
 confident
 confidential
@@ -473,6 +487,7 @@ congressional
 conjure
 conjuring
 conscience
+conscientious
 consensus
 consequence
 conservation
@@ -480,6 +495,7 @@ conservative
 conserve
 considerable
 considerate
+consideration
 consign
 consist
 consists
@@ -511,6 +527,7 @@ contractor
 contrary
 contrast
 controversial
+controversy
 convenient
 convent
 convention
@@ -556,6 +573,8 @@ cramped
 creativity
 creature
 credible
+crescent
+crescent-shaped
 crime
 cringe
 cringeworthy
@@ -594,6 +613,7 @@ dairy
 daisy
 damp
 darkness
+dawn
 daydream
 deaf
 dealt
@@ -625,6 +645,7 @@ definition
 deforestation
 defuse
 degree
+dehumanize
 delay
 delegation
 deliberate
@@ -633,6 +654,7 @@ delight
 delighted
 delightful
 deliver
+delivered
 delve
 demise
 democracy
@@ -643,6 +665,8 @@ dense
 dental
 dentist
 ✓ deodorant
+dependable
+depleting
 deportation
 depot
 depression
@@ -674,12 +698,14 @@ devise
 devoted
 devotion
 diabete
+diabetic
 dial
 dialogue
 diamond
 dictatorship
 diet
 diffuse
+dignity
 dilemma
 dioxide
 direct
@@ -720,7 +746,9 @@ distracted
 district
 disuse
 dive
+diverse
 diversity
+divide
 divided
 dividend
 divider
@@ -731,6 +759,7 @@ dominate
 doomed
 doomscrolling
 doorbell
+doorstep
 doorway
 dorm
 dormant
@@ -752,6 +781,7 @@ droplet
 dual
 dug
 dumb
+durability
 ✓ dusk
 dust
 duty
@@ -771,6 +801,7 @@ elbow
 elective
 electricity
 elegant
+elementary
 eligible
 eliminate
 elitism
@@ -816,6 +847,7 @@ entitled
 entitlement
 entrance
 entrepreneurial
+entrepreneurs
 entrust
 environmental
 environmentalist
@@ -825,6 +857,7 @@ epiphany
 episode
 equip
 erode
+erodes
 ✓ essay
 essential
 estate
@@ -951,6 +984,7 @@ fledged
 flee
 fleece
 flexible
+flicker
 flip
 flood
 flooded
@@ -994,6 +1028,7 @@ fulfillment
 fund
 fundamental
 funding
+fundraising
 funnel
 furious
 furiously
@@ -1043,6 +1078,7 @@ gourmet
 gown
 gradual
 grain
+grammatical
 grand
 grant
 granted
@@ -1086,8 +1122,10 @@ hallucinate
 halt
 hammering
 handful
+handheld
 handling
 handrail
+harassment
 hardliner
 hardly
 hare
@@ -1134,6 +1172,7 @@ hook
 hooked
 hooker
 hop
+horizon
 horrendously
 horrible
 horribly
@@ -1218,6 +1257,7 @@ inflationary
 influence
 ingestion
 inhabitant
+inherent
 inherit
 inherited
 initial
@@ -1245,6 +1285,7 @@ instructor
 instrument
 instrumentation
 insulation
+insulin
 insurance
 intact
 integrity
@@ -1257,6 +1298,7 @@ intent
 intention
 intentional
 intentionally
+interacted
 interaction
 intermediary
 internment
@@ -1271,6 +1313,7 @@ intolerance
 intonation
 intransitive
 intruder
+invading
 invasive
 inversely
 investigation
@@ -1323,6 +1366,7 @@ krill
 ```
 
 ```
+laboratory
 labour
 lactose
 ladder
@@ -1343,6 +1387,7 @@ leadership
 leaflets
 League
 leak
+leaned
 leap
 lease
 leather
@@ -1350,6 +1395,7 @@ lecture
 ledger
 legalize
 legally
+legendary
 legislation
 legislature
 legitimate
@@ -1361,6 +1407,7 @@ leukaemia
 leveraging
 levity
 levy
+lexical
 liberties
 libertine
 liberty
@@ -1486,6 +1533,7 @@ minor
 minority
 miracle
 miraculously
+mirror
 misconduct
 misery
 mishap
@@ -1497,6 +1545,8 @@ mist
 mistletoe
 mitigating
 mobility
+mock
+moderate
 moderation
 modernization
 modest
@@ -1568,11 +1618,13 @@ nest
 nestle
 nestling
 net-zero
+neutralize
 nickname
 niece
 nimble
 NIMBY
 No harm done
+nod
 nominate
 nominee
 Nomophobia
@@ -1591,6 +1643,7 @@ oar
 oath
 obesity
 obligatory
+obliged
 oblivion
 observer
 obsession
@@ -1709,6 +1762,7 @@ perplex
 persecute
 persecution
 personality
+perspective
 peruse/pursue
 pessimistic
 pesticide
@@ -1742,6 +1796,7 @@ playful
 playfully
 playfulness
 pleasant
+pledged
 plenty
 ✓ plot
 plunge
@@ -1885,6 +1940,7 @@ quicklime
 ✓ quiet
 quiz
 quizzes
+quote
 ```
 
 ```
@@ -1904,6 +1960,7 @@ rampant
 ranger
 rapport
 rational
+rays
 razor
 readymade
 realm
@@ -1926,6 +1983,7 @@ referee
 referendum
 reflect
 ✓ reform
+refraction
 refrigerator
 refugee
 regain
@@ -2012,6 +2070,7 @@ rhythm
 rib
 rife
 rifle
+rigid
 rinse
 rinsing
 ritual
@@ -2062,6 +2121,7 @@ scandal
 scant
 scary
 scatter
+scattering
 scenario
 scenarios
 scheme
@@ -2148,6 +2208,7 @@ sincere
 sink
 situation
 sizeable
+sketch
 skid
 skiing
 skip
@@ -2215,6 +2276,8 @@ sponsor
 spontaneity
 spontaneous
 spot
+spotlight
+spouse
 spraining
 spreadsheet
 sprint
@@ -2241,6 +2304,7 @@ stalk
 stand-alone
 stardust
 statue
+steadfast
 steadily
 steel
 steep
@@ -2266,6 +2330,8 @@ stranger
 strategic
 straw
 streamline
+streetlamps
+strengthening
 ✓ stress
 stretch
 strict
@@ -2285,6 +2351,7 @@ subsided
 subsidize
 substance
 substantial
+substantially
 subtle
 suburb
 suburban
@@ -2309,6 +2376,7 @@ surgery
 surprising
 surprisingly
 surround
+surveillance
 survey
 sushi
 suspect
@@ -2387,7 +2455,9 @@ thick
 thicken
 thistle
 thorough
+thoroughly
 thought
+thoughtful
 threshold
 thrilled
 throughout
@@ -2468,6 +2538,7 @@ tyre
 ubiquitous
 ultimate
 ultimately
+unaffiliated
 unanimously
 uncharted
 unconscionable
@@ -2484,6 +2555,7 @@ unexamined
 unexpected
 unexplored
 unfold
+unguarded
 uninspired
 unintentional
 uniqueness
@@ -2546,6 +2618,7 @@ violence
 violent
 viral
 virtually
+virtuous
 visible
 visibly
 vision
